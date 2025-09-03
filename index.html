@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Sidebar Background -->
+    <div class="sidebar-color"></div>
+
+    <main class="main-content">
+        <!-- Sidebar Navigation -->
+        <nav aria-label="Account Settings">
+            <header class="nav-header">
+                <figure>
+                    <img src="gasper.jpg" alt="Profile picture of Ildiko Gasper">
+                </figure>
+                <div class="image-title">
+                    <h2>Ildiko Gasper</h2>
+                    <p>@igasper</p>
+                </div>
+            </header>
+
+            <ul class="nav-links">
+                <li><a href="#"><i data-lucide="square"></i> General</a></li>
+                <li><a href="#"><i data-lucide="lock"></i> Password</a></li>
+                <li><a href="#"><i data-lucide="mail"></i> Invitations</a></li>
+                <li><a href="#" aria-current="page"><i data-lucide="credit-card"></i> Billing</a></li>
+                <li><a href="#"><i data-lucide="app-window"></i> Apps</a></li>
+                <li class="logout"><a href="#"><i data-lucide="log-out"></i> Log out</a></li>
+            </ul>
+        </nav>
+
+        <!-- Billing Section -->
+        <section class="history-section" aria-labelledby="order-history-heading">
+            <header class="order-header">
+                <h1 id="order-history-heading">Billing</h1>
+                <div class="order-info">
+                    <h3>Order History</h3>
+                    <p>Manage billing information and view receipts</p>
+                </div>
+            </header>
+
+            <!-- Table Container -->
+            <div class="container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Date</th>
+                            <th scope="col">Type</th>
+                            <th scope="col">Receipt</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Oct. 21, 2021</td>
+                            <td>Pro Annual</td>
+                            <td><button class="download-btn">Download</button></td>
+                        </tr>
+                        <tr>
+                            <td>Aug. 21, 2021</td>
+                            <td>Pro Portfolio</td>
+                            <td><button class="download-btn">Download</button></td>
+                        </tr>
+                        <tr>
+                            <td>July. 21, 2021</td>
+                            <td>Sponsored Post</td>
+                            <td><button class="download-btn">Download</button></td>
+                        </tr>
+                        <tr>
+                            <td>Jun. 21, 2021</td>
+                            <td>Sponsored Post</td>
+                            <td><button class="download-btn">Download</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="#" class="load-more">Load more</a>
+            </div>
+
+            <!-- Payment Method -->
+            <header class="pay">
+                <h3 id="payment-heading">Payment Method</h3>
+                <p>Manage billing information and view receipts</p>
+            </header>
+
+            <div class="payment-card">
+                <img src="Visa-Logo.png" alt="Visa card logo">
+                <span>Visa ending in 2255</span>
+                <button type="button">Remove</button>
+            </div>
+        </section>
+
+        <!-- Subscription Plan -->
+        <aside aria-labelledby="plan-heading" class="plan-card">
+            <p>Your plan</p>
+            <h2 id="plan-heading">Pro Annual</h2>
+            <time datetime="2021-11">Renews on Nov. 2021</time>
+            <button>Cancel subscription</button>
+        </aside>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

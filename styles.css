@@ -1,0 +1,339 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f6fa;
+    display: flex;
+}
+
+/* Sidebar background shape */
+.sidebar-color {
+    min-height: 110vh;
+    background-color: #ef4444;
+    width: 20%;
+    margin: 5% 25px 20px 5%;
+    border-radius: 40px;
+    position: relative;
+}
+
+/* Main content container */
+.main-content {
+    max-width: 1400px;
+    background-color: #ffffff;
+    width: 85%;
+    min-height: 70vh;
+    height: 100vh;
+    position: absolute;
+    left: 8rem;
+    top: 6.5rem;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    padding-bottom: 20px;
+}
+
+/* Sidebar Navigation */
+nav {
+    width: 25%;
+    height: 100vh;
+    background-color: #f9fafb;
+    border-radius: 30px 0 0 30px;
+    padding-bottom: 20px;
+}
+
+/* Profile header */
+.nav-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 30px 20px 20px;
+}
+
+.nav-header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.image-title {
+    font-size: small;
+}
+
+.image-title h2 {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+/* Navigation links */
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+
+.nav-links li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #333;
+    padding: 10px 20px;
+    font-size: 15px;
+    transition: 0.2s;
+    border-radius: 8px;
+}
+
+/* Active (current page) style */
+.nav-links li a[aria-current="page"] {
+    background-color: #ef4444;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Hover effects for links */
+.nav-links li a:hover {
+    background: #f3f4f6;
+    color: #111;
+    transform: translateX(2px);
+}
+
+/* Log out link spacing */
+.logout {
+    margin-top: 8rem;
+}
+
+/* Billing Header */
+.order-header {
+    margin: 30px 0 0 40px;
+}
+
+.order-header h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.order-info h3 {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+.order-info p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Table Container */
+.container {
+    max-width: 900px;
+    margin: 20px 0 0 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+/* Table Head */
+thead th {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 13px;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Table Body */
+tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background-color: #f9fafb;
+    transform: scale(1.01);
+}
+
+tbody td {
+    padding: 10px 12px;
+    font-size: 14px;
+    color: #374151;
+    vertical-align: middle;
+}
+
+tbody td:first-child {
+    font-weight: 600;
+}
+
+tbody td:nth-child(2) {
+    font-weight: 500;
+}
+
+/* Download Buttons */
+.download-btn {
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.download-btn:hover {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Load more link */
+.load-more {
+    color: #ef4444;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
+    margin: 5px 0;
+    transition: 0.2s;
+}
+
+.load-more:hover {
+    color: #dc2626;
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+
+/* Payment Section */
+.pay {
+    margin: 20px 0 0 40px;
+}
+
+.pay h3 {
+    margin-bottom: 3px;
+}
+
+.pay p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Payment Card */
+.payment-card {
+    margin: 10px 0 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 8px 10px;
+    background: #f9fafb;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.payment-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.payment-card img {
+    width: 40px;
+}
+
+.payment-card button {
+    margin-left: auto;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.payment-card button:hover {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Plan Card */
+.plan-card {
+    background-color: #ef4444;
+    height: 30vh;
+    width: 25%;
+    margin: 5rem 0 0 3rem;
+    border-radius: 10px;
+    padding: 15px;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.plan-card p {
+    font-size: 13px;
+    margin-bottom: 3px;
+    font-weight: 500;
+}
+
+.plan-card h2 {
+    margin-bottom: 3px;
+}
+
+.plan-card time {
+    font-size: 13px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.plan-card button {
+    border: 1px solid #fff;
+    background: #ef4444;
+    color: #fff;
+    border-radius: 8px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.plan-card button:hover {
+    background: #fff;
+    color: #ef4444;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .main-content {
+        flex-direction: column;
+        width: 95%;
+        left: 2%;
+        top: 2rem;
+    }
+
+    nav {
+        width: 100%;
+        border-radius: 30px 30px 0 0;
+    }
+
+    .plan-card {
+        width: 80%;
+        margin: 20px auto;
+    }
+}
